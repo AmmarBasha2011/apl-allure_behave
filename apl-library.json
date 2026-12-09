@@ -1,20 +1,20 @@
 {
-  "name": "allure_behave",
-  "package": "allure-behave",
-  "version": "1.0.0",
-  "title": "مكتبة allure_behave — مكتبة allure_behave للغة APL للغة APL",
-  "description": "مكتبة allure_behave للغة APL. كلمات عربية للغة APL تلف حزمة allure_behave.",
-  "entry": "allure_behave_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "allure-behave"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "allure_behave"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-allure_behave"
+ "name": "allure_behave",
+ "package": "allure-behave",
+ "version": "1.0.0",
+ "title": "مكتبة allure_behave للغة APL",
+ "description": "مكتبة allure_behave للغة APL. كلمات عربية للغة APL تلف حزمة allure_behave.",
+ "entry": "allure_behave_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "allure-behave"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "allure_behave"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-allure_behave"
 }
